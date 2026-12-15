@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Releases & Downloads
+    url: https://github.com/Shoren-Syi/omniforge-studio/releases
+    about: Download Windows Desktop (OmniForge.exe), Linux Headless builds, and SHA-256 checksums.
+  - name: 80-Tool MCP Reference
+    url: https://github.com/Shoren-Syi/omniforge-studio/blob/main/docs/TOOLS.md
+    about: Browse all 80 MCP tools, 2 resources, and coordinate conventions.
+  - name: Linux Headless Deployment Guide
+    url: https://github.com/Shoren-Syi/omniforge-studio/blob/main/docs/LINUX_HEADLESS.md
+    about: Environment variables, Playwright Chromium setup, and HTTP/MCP configuration.

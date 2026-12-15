@@ -1,0 +1,64 @@
+name: Bug Report
+description: Report a bug in Windows Desktop or Linux Headless builds
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting an issue with **OmniForge Studio**! Please include exact versions and reproduction details so we can diagnose it quickly.
+
+  - type: dropdown
+    id: build
+    attributes:
+      label: Build / Runtime
+      options:
+        - Windows Desktop (OmniForge.exe)
+        - Linux Headless (OmniForge-Headless-7.0.zip)
+        - Both / Unsure
+    validations:
+      required: true
+
+  - type: dropdown
+    id: interface
+    attributes:
+      label: Interface Used
+      options:
+        - Desktop GUI
+        - MCP stdio (--mcp)
+        - HTTP MCP (/mcp)
+        - REST API (/api/command)
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Release Version & Environment
+      description: Release tag, OS, Node.js version (for Linux headless), FFmpeg version, and MCP client (if applicable).
+      placeholder: "v7.0.0 · Ubuntu 24.04 (WSL 2) · Node 22.x · Claude Desktop"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What Happened?
+      description: Describe the unexpected behavior and what you expected instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps / MCP Payload to Reproduce
+      description: Include the minimal steps or JSON tool call payload (`tools/call` or `/api/command`).
+      render: json
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant Logs or Stderr Output
+      render: shell
